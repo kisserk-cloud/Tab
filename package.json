@@ -1,0 +1,17 @@
+{
+  "name": "tab",
+  "version": "1.0.0",
+  "description": "Tab — open a tab for anything, get paid by anyone",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute tab-db --file=schema.sql"
+  },
+  "dependencies": {
+    "hono": "^4.4.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.60.0"
+  }
+}

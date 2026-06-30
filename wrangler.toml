@@ -1,0 +1,19 @@
+name = "tab"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Serves everything in /public as static files automatically.
+# The Worker only handles /api/* routes.
+[assets]
+directory = "./public"
+
+# D1 database — run `npm run db:init` after `wrangler d1 create tab-db`
+# to create the tables. Replace database_id after running that command.
+[[d1_databases]]
+binding = "DB"
+database_name = "tab-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# All secrets are set via `wrangler secret put <KEY>` — never hardcoded.
+# See DEPLOY-CLOUDFLARE.md for the full list.
